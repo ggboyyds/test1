@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(winget --version)",
+      "Bash(scoop --version)",
+      "Bash(where gh *)"
+    ]
+  }
+}
